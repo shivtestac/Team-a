@@ -13,5 +13,5 @@ jobs:
     # -----------------------------
     uses: shivtestac/platform-pipelines/.github/workflows/deploy.yml@main
     with:
-      team: Team-a
+      team: team-a
       app_name: app1
