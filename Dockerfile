@@ -10,4 +10,4 @@ RUN opentelemetry-bootstrap -a install
 COPY . .
 
 # Use the opentelemetry wrapper to start the app
-CMD ["opentelemetry-instrument", "python", "app.py"]
+CMD ["opentelemetry-instrument", "--traces_exporter", "otlp", "--logs_exporter", "otlp", "python", "app.py"]
