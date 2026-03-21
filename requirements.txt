@@ -1,5 +1,11 @@
-flask
-opentelemetry-api
-opentelemetry-sdk
-opentelemetry-instrumentation-flask
-opentelemetry-exporter-otlp
+flask==3.0.3
+opentelemetry-api==1.24.0
+opentelemetry-sdk==1.24.0
+opentelemetry-distro==0.45b0
+opentelemetry-instrumentation==0.45b0
+opentelemetry-instrumentation-flask==0.45b0
+# These two are required for the "otlp" exporter to work over gRPC
+opentelemetry-exporter-otlp==1.24.0
+opentelemetry-exporter-otlp-proto-grpc==1.24.0
+# For the manual log test we did earlier
+requests==2.32.4
