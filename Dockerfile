@@ -5,12 +5,10 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-# Install auto instrumentation
+# This installs the necessary instrumentation libraries
 RUN opentelemetry-bootstrap -a install
 
 COPY . .
 
-CMD ["opentelemetry-instrument", \
-     "--traces_exporter", "otlp", \
-     "--logs_exporter", "otlp", \
-     "python", "app.py"]
+# Environment variables in K8s will handle the configuration
+CMD ["opentelemetry-instrument", "python", "app.py"]
