@@ -8,7 +8,7 @@ logger = logging.getLogger(__name__)
 @app.route("/")
 def home():
     logger.info("Home endpoint hit")
-    return "App is running!"
+    return "Hlo Shiv,App is running!"
 
 @app.route("/fibonacci")
 def fibonacci():
