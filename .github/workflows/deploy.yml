@@ -11,7 +11,7 @@ jobs:
       id-token: write
       contents: read
     # -----------------------------
-    uses: shivtestac/platform-pipelines/.github/workflows/deploy.yml@main
+    uses: shivtestac/demo-proj/.github/workflows/deploy.yml@main
     with:
       team: Team-a
       app_name: app1
